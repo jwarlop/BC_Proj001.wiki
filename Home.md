@@ -1,2 +1,11 @@
-Welcome to the BC_Proj001 wiki!
+# Project #1 UCSD Bootcamp
+## Medicare Analysis
+### Team Members
+* Noreen Malik
+* Rene
+* John Warlop
+* Alex Wooten
+
+***
+
 
