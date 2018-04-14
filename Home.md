@@ -2,7 +2,7 @@
 ## Medicare Analysis
 ### Team Members
 * Noreen Malik
-* Rene
+* Rene Venema
 * John Warlop
 * Alex Wooten
 
