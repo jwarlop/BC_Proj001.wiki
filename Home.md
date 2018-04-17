@@ -6,7 +6,15 @@
 * John Warlop
 * Alex Wooten
 
-***
+## John's Section
+
+# Hypothesis
+  
+# Data Sources
+
+# Assumptions
+
+
 
 Lesson Learned
 * Read documentation
