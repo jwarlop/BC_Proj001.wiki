@@ -10,8 +10,19 @@
 
 # Hypothesis
   
-# Data Sources
+# Sources
 
+* API key to be used with sodapy:
+  https://dev.socrata.com/ for API key to be used with sodapy
+* Hospital Charge Date: 
+  https://data.cms.gov/Medicare-Inpatient/Inpatient-Prospective-Payment-System-IPPS-Provider/97k6-zzx3
+* Number of people 65 and older per US State 2015:
+
+* Centroid per US State:
+  https://www.mediawiki.org/wiki/GeoHack
+
+
+  
 # Assumptions
 
 
