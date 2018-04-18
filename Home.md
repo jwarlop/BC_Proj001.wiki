@@ -5,7 +5,7 @@
 * [Rene Venema](#rene)
 * [John Warlop](#john)
 * [Alex Wooten](#alex)
-** [Appendix](#appendix)
+### [Appendix](#appendix)
 
 <a name="noreen"></a>
 # Noreen's Section
