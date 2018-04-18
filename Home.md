@@ -29,7 +29,6 @@
 ## Hypothesis
 
 There's a correlation between Average Covered Charges and Average Medicare Payments.
-Statistical calculations support this hypothesis.
   
 ## Sources
 
@@ -55,6 +54,8 @@ Start with one main overall plot and try to zoom in using additional plots with 
 
 ## Conclusions
 
+There seems to be a correlation between Average Covered Charges and Average Medicare Payments.
+Statistical calculations support this hypothesis.
 
 <a name="john"></a>
 # John's Section
