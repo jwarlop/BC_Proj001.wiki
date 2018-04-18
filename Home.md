@@ -47,13 +47,13 @@
 ## Sources
    
 ## Assumptions
-   Out of pocket costs can be calculated from medicare data using 
+   Out of pocket costs can be calculated from medicare data using.
 ## Analysis
    ![screenshot](https://github.com/jwarlop/BC_Proj001/blob/master/agi_vs_avg_oop.png)
 ## Lessons Learned
 
 ## Conclusions
-
+   Given then limited availability of medicare data which can be drilled down to sdfsadfasdfasdfasdfasdfasdfsadfsadfsadf
 
 
 <a name="alex"></a>
