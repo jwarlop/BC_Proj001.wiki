@@ -45,8 +45,8 @@
 ## Hypothesis
    Those tax filers with higher adjusted gross incomes pay more in out-of-pocket.
 ## Sources
-   IRS - 
-   HHS - 
+   IRS - https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-statistics-2015-zip-code-data-soi
+   HHS - https://dev.socrata.com/foundry/data.cms.gov/ehrv-m9r6
 ## Assumptions
 * Out of pocket costs can be calculated from medicare data
    
