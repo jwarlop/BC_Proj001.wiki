@@ -53,9 +53,9 @@
 ## Analysis
    ![screenshot](https://github.com/jwarlop/BC_Proj001/blob/master/agi_vs_avg_oop.png)
 ## Lessons Learned
-* The particular form of data that you are looking for is not readily available w/o cost
-* When data is found, it is not in the form in which you would like it
-* 
+* The particular form of data that you are looking for is not readily available w/o cost.
+* When data is found, it is not in the form in which you would like it.
+* Using Jupyter Notebooks is problomatic when git is used.
 ## Conclusions
    Given the limited availability of medicare data which can be drilled down to showing the specificity of out of pocket costs.  The limited view I was able to gather -- typical out-of-pocket costs are $4500 dollars -- did show that out-of-pocket cost do not correlate with higher adjusted gross incomes.
 
