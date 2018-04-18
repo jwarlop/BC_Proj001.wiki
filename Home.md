@@ -66,6 +66,7 @@
   I hypothesized that the population of an area would have no effect on provider out-of-pocket costs.
 ## Sources
 Data.CMS.gov - https://data.cms.gov/Medicare-Inpatient/Inpatient-Prospective-Payment-System-IPPS-Provider/97k6-zzx3
+
 Census data - https://www.census.gov/data/tables/2017/demo/popest/state-total.html
 ## Assumptions
 To calculate out-of-pocket costs, I subtracted: average total payments - average medicare payments = out-of-pocket
