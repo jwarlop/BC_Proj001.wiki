@@ -6,12 +6,18 @@
 * John Warlop
 * Alex Wooten
 
-## John's Section
+# John's Section
+<a name="pookie"></a>
 
-# Hypothesis
+## Hypothesis
   
-# Sources
+## Sources
 
+## Assumptions
+
+## Analysis
+
+## Conclusions
 * API key to be used with sodapy:
   https://dev.socrata.com/ for API key to be used with sodapy
 * Hospital Charge Date: 
