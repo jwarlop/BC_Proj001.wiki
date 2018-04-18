@@ -43,12 +43,13 @@
 # John's Section
 
 ## Hypothesis
-   Those tax filers with higher adjusted gross incomes pay more in out-of-pocket.
+   Tax filers with higher adjusted gross incomes pay more in out-of-pocket costs.
 ## Sources
 * IRS - https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-statistics-2015-zip-code-data-soi
 * HHS - https://dev.socrata.com/foundry/data.cms.gov/ehrv-m9r6
 ## Assumptions
 * Out of pocket costs can be calculated from medicare data
+* IRS data bins for agi(25K width) assumed all filers average agi was midpoint in range
    
 ## Analysis
    ![screenshot](https://github.com/jwarlop/BC_Proj001/blob/master/agi_vs_avg_oop.png)
