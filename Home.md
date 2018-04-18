@@ -48,8 +48,8 @@
    IRS - 
    HHS - 
 ## Assumptions
-* o
-   Out of pocket costs can be calculated from medicare data using.
+* Out of pocket costs can be calculated from medicare data
+   
 ## Analysis
    ![screenshot](https://github.com/jwarlop/BC_Proj001/blob/master/agi_vs_avg_oop.png)
 ## Lessons Learned
