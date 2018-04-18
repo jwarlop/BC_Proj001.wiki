@@ -27,14 +27,31 @@
 # Rene's Section
 
 ## Hypothesis
+
+There's a correlation between Average Covered Charges and Average Medicare Payments.
+Statistical calculations support this hypothesis.
   
 ## Sources
 
+* https://data.cms.gov/Medicare-Inpatient/Inpatient-Prospective-Payment-System-IPPS-Provider/97k6-zzx3
+* https://en.wikipedia.org/wiki/List_of_geographic_centers_of_the_United_States
+* https://www.census.gov/
+
 ## Assumptions
+
+Majority of people who are entitled to Medicare are aged 65 and plus.
 
 ## Analysis
 
 ## Lessons Learned
+
+Can be tough to find reliable data.
+Ask for peer review:
+
+* one of my plot shows absolute differences whereas it should've been relative differences
+* one of my Top 5 data frames should've been sorted descending, not ascending.
+
+Start with one main overall plot and try to zoom in using additional plots with subsets.
 
 ## Conclusions
 
