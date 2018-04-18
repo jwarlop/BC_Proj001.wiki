@@ -55,7 +55,7 @@
 
 
 <a name="alex"></a>
-Alex's Section
+# Alex's Section
 ## Hypothesis
   
 ## Sources
