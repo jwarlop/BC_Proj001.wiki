@@ -3,11 +3,11 @@
 ### Team Members
 * Noreen Malik
 * Rene Venema
-* John Warlop[pookie](#pookie)
+* John Warlop[John Warlop](#john)
 * Alex Wooten
 
 # John's Section
-<a name="pookie"></a>
+<a name="john"></a>
 
 ## Hypothesis
   
