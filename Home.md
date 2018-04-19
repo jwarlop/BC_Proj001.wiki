@@ -14,7 +14,7 @@
 ```diff
 - For Noreen's work as project manager, follow links HANDOUT and PRESENTATION 
 ```
-[PRESENTATION](https://github.com/jwarlop/BC_Proj001/blob/master/DataVizPresentation_PPT.pdf)
+[PRESENTATION](https://github.com/jwarlop/BC_Proj001/blob/master/DataVizPresentation_PPT.pdf) | 
 [HANDOUT](https://github.com/jwarlop/BC_Proj001/blob/master/hospital%20charge%20data%20handout%20PDF.pdf)
 ## Hypothesis(see links above)
   
