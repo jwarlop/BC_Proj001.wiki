@@ -19,9 +19,9 @@
 
 ## Analysis
 
-## Lessons Learned Plan Plan Plan
+## Lessons Learned Deal with what you have. There will be no perfect data set. Adjust what you are able to and keep going. There will be road bumps along the way but know the general direction you are going
 
-## Conclusions
+## Conclusions Project could not have been alone. Great team effort. Everyone did their piece to make the whole puzzle.
 
 <a name="rene"></a>
 # Rene's Section
