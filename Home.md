@@ -7,14 +7,13 @@
 * [Alex Wooten](#alex)
 ### [Appendix](#appen)
 
-```diff
-+ this will be highlighted in green
-- this will be highlighted in red
-```
+
 
 <a name="noreen"></a>
 # Noreen's Section
-
+```diff
+- For Noreen's work as project manager, follow links HANDOUT and PRESENTATION 
+```
 <span style="color:red">Noreen's project manager material, follow link below</span>.
 ## Hypothesis
   
