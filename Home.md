@@ -14,14 +14,15 @@
 ```diff
 - For Noreen's work as project manager, follow links HANDOUT and PRESENTATION 
 ```
-<span style="color:red">Noreen's project manager material, follow link below</span>.
-## Hypothesis
+[PRESENTATION](https://github.com/jwarlop/BC_Proj001/blob/master/DataVizPresentation_PPT.pdf)
+[HANDOUT](https://github.com/jwarlop/BC_Proj001/blob/master/hospital%20charge%20data%20handout%20PDF.pdf)
+## Hypothesis(see links above)
   
-## Sources
+## Sources(see links above)
 
-## Assumptions
+## Assumptions(see links above)
 
-## Analysis
+## Analysis(see links above)
 
 ## Lessons Learned Deal with what you have. There will be no perfect data set. Adjust what you are able to and keep going. There will be road bumps along the way but know the general direction you are going
 
