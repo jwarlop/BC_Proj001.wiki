@@ -7,6 +7,11 @@
 * [Alex Wooten](#alex)
 ### [Appendix](#appen)
 
+```diff
++ this will be highlighted in green
+- this will be highlighted in red
+```
+
 <a name="noreen"></a>
 # Noreen's Section
 
